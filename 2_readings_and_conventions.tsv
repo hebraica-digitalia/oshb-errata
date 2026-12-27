@@ -1,0 +1,34 @@
+ref	word_id	reading	word	word_corrected	lemma	lemma_corrected	morph	morph_corrected	kind	reason
+Gen.31.11	01daV		בַּ/חֲל֖וֹם		b/2472		HR/Ncmsa	HRd/Ncmsa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with the article, as in the ETCBC's BHSA.
+Gen.35.7	01g48		אֵ֖ל		410	416+	HNcmsc	HNp	parts of a compound name	El-beth-el, the name Jacob gives the place, has a number of its own, 416. Np on this part is our rule (every part of a name is Np).
+Gen.35.7	01enX		בֵּֽית		1008+	416+	HNp		parts of a compound name	El-beth-el, the name Jacob gives the place, has a number of its own, 416.
+Gen.35.7	019J8		אֵ֑ל		1008	416	HNp		parts of a compound name	El-beth-el, the name Jacob gives the place, has a number of its own, 416.
+Lev.27.16	03qKP		בַּ/חֲמִשִּׁ֖ים		b/2572		HRd/Acbpa	HR/Acbpa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. 'At fifty shekels': read without it.
+Num.12.6	04pWC		בַּ/חֲל֖וֹם		b/2472		HR/Ncmsa	HRd/Ncmsa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with it, as its parallel 'in the vision' in the same verse has it.
+Deut.4.43	05k2R		רָאמֹ֤ת		7216	7433+	HNp		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Deut.4.43	05cC4		בַּ/גִּלְעָד֙		b/1568	b/7433	HRd/Np		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Josh.13.30	06a9y		חַוֺּ֥ת		2333	2334+	HNcfpc	HNp	parts of a compound name	Read as the name Havvoth-jair, 2334, as OSHB has it in Num 32:41, Deut 3:14, Judg 10:4, not as 'the villages of Jair'. Np on this part is our rule (every part of a name is Np).
+Josh.13.30	06am8		יָאִ֛יר		2971	2334	HNp		parts of a compound name	Read as the name Havvoth-jair, 2334, as OSHB has it in Num 32:41, Deut 3:14, Judg 10:4, not as 'the villages of Jair'.
+Josh.20.8	06MNb		רָאמֹ֤ת		7216	7433+	HNp		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Josh.20.8	06BW3		בַּ/גִּלְעָד֙		b/1568	b/7433	HRd/Np		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Josh.21.38	06X7A		רָמֹ֥ת		7433	7433+	HNp		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Josh.21.38	06YA6		בַּ/גִּלְעָ֖ד		b/1568	b/7433	HRd/Np		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+Judg.8.11	07qwh		בָֽ/אֳהָלִ֔ים		b/168		HR/Ncmpa	HRd/Ncmpa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with the article, as in the ETCBC's BHSA.
+1Sam.9.1	09cZW		יְמִינִ֑י		3227 b	1145	HNgmsa		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
+1Sam.9.4	09VLE		יְמִינִ֖י		3227 b	1145	HNgmsa		parts of a compound name	'Benjaminite' coded 1145 as everywhere; 'land' is not a part of the name.
+1Sam.22.7	0937i		בְּנֵ֣י		1121 a	1145+	HNgmpc		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
+1Sam.22.7	09WkH		יְמִינִ֑י		3227 b	1145	HNgmsa		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
+2Sam.20.1	10U5m		יְמִינִ֑י		3228	1145	HNgmsa		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
+1Kgs.9.27	11N2d		בָּֽ/אֳנִי֙		b/590		HR/Ncbsa	HRd/Ncbsa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with it: the fleet of the verse before.
+Jer.35.10	242Pc		בָּֽ/אֳהָלִ֑ים		b/168		HR/Ncmpa	HRd/Ncmpa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with the article, as in the ETCBC's BHSA.
+Mic.4.8	33gbT		מִגְדַּל		4026	4029+	HNcbsc	HNp	parts of a compound name	Read as the name Migdal-eder, 4029, as OSHB has it in Gen 35:21, not as 'tower of the flock'. Np on this part is our rule (every part of a name is Np).
+Mic.4.8	33wMq		עֵ֗דֶר		5739	4029	HNcmsa	HNp	parts of a compound name	Read as the name Migdal-eder, 4029, as OSHB has it in Gen 35:21, not as 'tower of the flock'. Np on this part is our rule (every part of a name is Np).
+Ps.78.47	19gyJ		בַּֽ/חֲנָמַֽל		b/2602		HR/Ncmsa	HRd/Ncmsa	article in a preposition	Before this hataf vowel the preposition is pointed alike with and without the article. Read with it, as its parallel 'with hail' in the same verse has it.
+Esth.2.5	173iR		אִ֥ישׁ		1145+	376	HNcmsa		parts of a compound name	'A Benjaminite man': 'man' is not a part of the name and has its own lemma, 376.
+Neh.11.14	167ss		הַ/גְּדוֹלִֽים		d/1419 b	d/1419 a	HTd/Aampa		lemma	1419 b is the proper name Haggedolim, but the word is coded as an article and an adjective: the adjective 'great' is 1419 a.
+1Chr.2.23	138HV		חַוֺּ֨ת		2333	2334+	HNcfpc	HNp	parts of a compound name	Read as the name Havvoth-jair, 2334, as OSHB has it in Num 32:41, Deut 3:14, Judg 10:4, not as 'the villages of Jair'. Np on this part is our rule (every part of a name is Np).
+1Chr.2.23	13j8W		יָאִ֧יר		2971	2334	HNp		parts of a compound name	Read as the name Havvoth-jair, 2334, as OSHB has it in Num 32:41, Deut 3:14, Judg 10:4, not as 'the villages of Jair'.
+1Chr.6.65	13una		רָאמ֥וֹת		7216	7433+	HNp		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+1Chr.6.65	13em6		בַּ/גִּלְעָ֖ד		b/1568	b/7433	HRd/Np		parts of a compound name	Ramoth in Gilead, the city of refuge, read as the same name as Ramoth-gilead, 7433.
+1Chr.27.12	13mHz	qere	לַ/בֵּ֣ן		l/1121 a	l/1145+	HRd/Ngmsa		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
+1Chr.27.12	13Eb6	qere	יְמִינִ֑י		3227	1145	HNgmsa		parts of a compound name	'Benjaminite' coded one way everywhere, as OSHB mostly does: 1145+ on the first word, 1145 on the second.
