@@ -6,7 +6,7 @@ Corrections to the lemmas, the morphology codes and the division of words into p
 The morphology of OSHB is the main grammatical analysis at
 [Studia Hebraica Digitalia](https://hebraica-digitalia.org). It covers more than 300,000 words, and we are grateful to
 its makers for the work and for giving it to everyone. This is the full list of the corrections with which we use it,
-for the OSHB project and for anyone else who works with its data: 284 values in 254 words.
+for the OSHB project and for anyone else who works with its data: 285 values in 254 words.
 
 ## The tables
 
@@ -33,11 +33,11 @@ Tab-separated text, UTF-8, no quoting; the first line names the columns. One row
 | Kind | Table 1 | Table 2 |
 |---|---|---|
 | parts of a compound name | 54 | 25 |
-| lemma on a pronominal suffix | 49 | |
+| lemma on a pronominal suffix | 48 | |
 | letter of the lemma missing (`7451` for `7451 a`) | 22 | |
 | pronoun and suffix confused (`Pp`, `Sp`, `Sn`) | 21 | |
 | lemma of a neighbouring word, or its code | 16 | |
-| division of the word | 13 | |
+| division of the word | 14 | |
 | lemma | 12 | 1 |
 | code of a prefix | 12 | |
 | morphology code | 9 | |

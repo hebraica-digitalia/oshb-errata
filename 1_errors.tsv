@@ -188,7 +188,7 @@ Eccl.6.10	21fTQ	qere	שֶׁ/תַּקִּ֖יף		s/8623		HTd/Aamsa	HTr/Aamsa	code
 Lam.1.20	25ygU		צַר		6887	6862 a	HAamsa		lemma	The code is that of an adjective, the lemma 6887 a verb; the adjective is 6862 a.
 Lam.3.43	25ozy		בָ/אַף֙		b/639		HR/Ncmsa	HRd/Ncmsa	article in a preposition	The qamats is the article's vowel, as in Isa 14:6 (HRd); without the article the preposition has a shva (Lam 3:66).
 Dan.3.3	27TVv		לַ/חֲנֻכַּ֣ת		l/2597		AC/Ncfsc	AR/Ncfsc	code of a prefix	The prefix is a preposition (its lemma code is l): R.
-Dan.3.29	27ybM		וּ/מִ/נִּי֮		c/m/4481	c/m	AC/R/Sp1cs		lemma on a pronominal suffix	The preposition is coded twice, m and 4481; the letter codes alone are kept. The same Aramaic form is c/4481, divided otherwise, in Dan 4:3, Ezra 4:19, 6:8, 7:21: that would do as well.
+Dan.3.29	27ybM		וּ/מִ/נִּי֮	וּ/מִנִּ/י֮	c/m/4481	c/4481	AC/R/Sp1cs		division of the word	The preposition is coded twice, m and 4481, and divided before the nun; the same Aramaic form is one preposition and the suffix, c/4481, in Dan 4:3, Ezra 4:19, 6:8, 7:21.
 Dan.4.21	27mwg		מַלְכָּֽ/א		4430		ANcmsc/Sp1cs	ANcmsd/Td	lemma of a neighbouring word	'My lord the king': the suffix 1cs of 'my lord' is repeated on 'the king', whose last letter is the determined ending (ANcmsd/Td 133 times).
 Dan.4.22	27CqB		לָ֣/ךְ		l		AR/To	ATo/Sp2ms	pronoun and suffix confused	The object marker with a suffix, coded as a preposition and an object marker; ATo/Sp2ms in the same phrase in Dan 4:29.
 Dan.4.23	27HmR		דִּ֣י		1768		AAafsa	ATr	lemma of a neighbouring word	The particle di has the code of the adjective before it; ATr elsewhere.
